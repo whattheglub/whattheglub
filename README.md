@@ -12,9 +12,9 @@ hello! i have many aliases, but most call me pip!
 <p align="center">
 i'm a sp&hp pip pirrup and betty grof fullfic ^_^
 <p align="center">
-i am 17 as of september 28th 2026 (my birthday)!
+i am 17 as of september 28 2026 (my birthday)!
 <p align="center">
-i love my friends and my sweetheart doggy dearly
+i love my bffs and my sweetheart doggy dearly
 </p>
 
 <p align="center">
