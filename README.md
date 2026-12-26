@@ -10,11 +10,11 @@
 <p align="center">
 hello! i have many aliases, but most call me pip!
 <p align="center">
-i am a south park & hellpark pip fictkin ^_^
+i am a south park & hellpark pip fictionkin ^_^
 <p align="center">
-i am 16 as of 9/28/25!
+i am 17 as of september 28th 2026 (my birthday)!
 <p align="center">
-i love my friends and my puppy bf dearly!
+i love my friends and my sweetheart doggy dearly
 </p>
 
 <p align="center">
