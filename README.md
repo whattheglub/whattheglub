@@ -10,7 +10,7 @@
 <p align="center">
 hello! i have many aliases, but most call me pip!
 <p align="center">
-i am a south park & hellpark pip fictionkin ^_^
+i'm a sp&hp pip pirrup and betty grof fullfic ^_^
 <p align="center">
 i am 17 as of september 28th 2026 (my birthday)!
 <p align="center">
